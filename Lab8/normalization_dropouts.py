@@ -6,7 +6,7 @@ from torchvision.transforms import v2
 
 
 
-# 1. BATCH NORMALIZATION FROM SCRATCH
+#BATCH NORMALIZATION FROM SCRATCH
 
 class MyBatchNorm(nn.Module):
 
@@ -27,7 +27,7 @@ class MyBatchNorm(nn.Module):
 
 
 
-# 2. LAYER NORMALIZATION FROM SCRATCH
+#  LAYER NORMALIZATION FROM SCRATCH
 
 
 class MyLayerNorm(nn.Module):
@@ -49,7 +49,7 @@ class MyLayerNorm(nn.Module):
 
 
 
-# 3. DROPOUT FROM SCRATCH
+#  DROPOUT FROM SCRATCH
 
 
 class MyDropout(nn.Module):
@@ -69,7 +69,7 @@ class MyDropout(nn.Module):
 
 
 
-# 4. NEURAL NETWORK
+#NEURAL NETWORK
 
 
 class NeuralNetwork(nn.Module):
@@ -123,7 +123,7 @@ class NeuralNetwork(nn.Module):
 
 
 
-# 5. LOAD DATA
+#  LOAD DATA
 
 
 def load_data():
@@ -152,7 +152,7 @@ def load_data():
 
 
 
-# 6. TRAIN
+#  TRAIN
 
 
 def train(dataloader, model, loss_fn, optimizer, device, epochs):
@@ -188,7 +188,7 @@ def train(dataloader, model, loss_fn, optimizer, device, epochs):
 
 
 
-# 7. TEST
+# TEST
 
 
 def test(dataloader, model, loss_fn, device):
@@ -218,7 +218,7 @@ def test(dataloader, model, loss_fn, device):
 
 
 
-# 8. RUN EXPERIMENT
+
 
 
 def run_experiment(name, normalization=None, dropout=False,
